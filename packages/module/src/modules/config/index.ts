@@ -7,6 +7,7 @@ import { createAddonGlobals } from './addons/globals'
 import { setupDevToolsIntegration } from './devtools'
 import { initRootESLintConfig } from './init'
 import { generateESLintConfig } from './generate'
+import { getConfigDtsPath } from './utils'
 
 export async function setupConfigGen(options: ModuleOptions, nuxt: Nuxt) {
   const {
@@ -33,7 +34,9 @@ export async function setupConfigGen(options: ModuleOptions, nuxt: Nuxt) {
     const { code, codeDts, configFile } = await generateESLintConfig(options, nuxt, addons)
     await fs.mkdir(dirname(configFile), { recursive: true })
     await fs.writeFile(configFile, code, 'utf-8')
-    await fs.writeFile(configFile.replace(/\.mjs$/, '.d.mts'), codeDts, 'utf-8')
+    const dtsFile = getConfigDtsPath(configFile)
+    if (dtsFile)
+      await fs.writeFile(dtsFile, codeDts, 'utf-8')
     _configFile = configFile
   }
 

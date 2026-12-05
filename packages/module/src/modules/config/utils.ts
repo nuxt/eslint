@@ -58,3 +58,14 @@ export function getDirs(nuxt: Nuxt, options: ModuleOptions): NuxtESLintConfigOpt
 
   return dirs
 }
+
+/**
+ * Get the path of the type declaration file for the generated config.
+ * Returns `undefined` when the config file is TypeScript and needs no declaration.
+ */
+export function getConfigDtsPath(configFile: string): string | undefined {
+  const match = configFile.match(/\.([cm]?)js$/)
+  if (!match)
+    return undefined
+  return `${configFile.slice(0, -match[0].length)}.d.${match[1]}ts`
+}
