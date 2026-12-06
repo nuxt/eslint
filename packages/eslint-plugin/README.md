@@ -1,4 +1,4 @@
-# `@nuxt/eslint`
+# `@nuxt/eslint-plugin`
 
 [![npm version][npm-version-src]][npm-version-href]
 [![npm downloads][npm-downloads-src]][npm-downloads-href]
@@ -9,13 +9,13 @@ Refer to the [documentation](https://nuxt.com/modules/eslint/plugin) for more de
 
 <!-- Badges -->
 
-[npm-version-src]: https://img.shields.io/npm/v/@nuxt/eslint?style=flat-square
-[npm-version-href]: https://npmjs.com/package/@nuxt/eslint
-[npm-downloads-src]: https://img.shields.io/npm/dm/@nuxt/eslint?style=flat-square
-[npm-downloads-href]: https://npmjs.com/package/@nuxt/eslint
+[npm-version-src]: https://img.shields.io/npm/v/@nuxt/eslint-plugin?style=flat-square
+[npm-version-href]: https://npmjs.com/package/@nuxt/eslint-plugin
+[npm-downloads-src]: https://img.shields.io/npm/dm/@nuxt/eslint-plugin?style=flat-square
+[npm-downloads-href]: https://npmjs.com/package/@nuxt/eslint-plugin
 [github-actions-src]: https://img.shields.io/github/workflow/status/nuxt/eslint/ci/main?style=flat-square
 [github-actions-href]: https://github.com/nuxt/eslint/actions?query=workflow%3Aci
 [codecov-src]: https://img.shields.io/codecov/c/gh/nuxt/eslint/main?style=flat-square
 [codecov-href]: https://codecov.io/gh/nuxt/eslint
-[bundlephobia-src]: https://img.shields.io/bundlephobia/minzip/@nuxt/eslint?style=flat-square
-[bundlephobia-href]: https://bundlephobia.com/package/@nuxt/eslint
+[bundlephobia-src]: https://img.shields.io/bundlephobia/minzip/@nuxt/eslint-plugin?style=flat-square
+[bundlephobia-href]: https://bundlephobia.com/package/@nuxt/eslint-plugin
