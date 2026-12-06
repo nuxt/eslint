@@ -1,4 +1,4 @@
-# `@nuxt/eslint-config`
+# `@nuxt/eslint`
 
 [![npm version][npm-version-src]][npm-version-href]
 [![npm downloads][npm-downloads-src]][npm-downloads-href]
@@ -9,15 +9,13 @@ Refer to the [documentation](https://nuxt.com/modules/eslint/config) for more de
 
 <!-- Badges -->
 
-[npm-version-src]: https://img.shields.io/npm/v/@nuxt/eslint-config?style=flat-square
+[npm-version-src]: https://img.shields.io/npm/v/@nuxt/eslint?style=flat-square
 [npm-version-href]: https://npmjs.com/package/@nuxt/eslint-config
-[npm-downloads-src]: https://img.shields.io/npm/dm/@nuxt/eslint-config?style=flat-square
+[npm-downloads-src]: https://img.shields.io/npm/dm/@nuxt/eslint?style=flat-square
 [npm-downloads-href]: https://npmjs.com/package/@nuxt/eslint-config
-[github-actions-src]: https://img.shields.io/github/workflow/status/nuxt/eslint-config/ci/main?style=flat-square
-[github-actions-href]: https://github.com/nuxt/eslint-config/actions?query=workflow%3Aci
-[codecov-src]: https://img.shields.io/codecov/c/gh/nuxt/eslint-config/main?style=flat-square
-[codecov-href]: https://codecov.io/gh/nuxt/eslint-config
-[lgtm-src]: https://img.shields.io/lgtm/grade/javascript/github/nuxt/eslint-config?style=flat-square
-[lgtm-href]: https://lgtm.com/projects/g/nuxt/eslint-config
-[bundlephobia-src]: https://img.shields.io/bundlephobia/minzip/@nuxt/eslint-config?style=flat-square
-[bundlephobia-href]: https://bundlephobia.com/package/@nuxt/eslint-config
+[github-actions-src]: https://img.shields.io/github/workflow/status/nuxt/eslint/ci/main?style=flat-square
+[github-actions-href]: https://github.com/nuxt/eslint/actions?query=workflow%3Aci
+[codecov-src]: https://img.shields.io/codecov/c/gh/nuxt/eslint/main?style=flat-square
+[codecov-href]: https://codecov.io/gh/nuxt/eslint
+[bundlephobia-src]: https://img.shields.io/bundlephobia/minzip/@nuxt/eslint?style=flat-square
+[bundlephobia-href]: https://bundlephobia.com/package/@nuxt/eslint
